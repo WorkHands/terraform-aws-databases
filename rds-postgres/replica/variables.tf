@@ -116,3 +116,9 @@ variable "parameter_group_name" {
   type        = string
   default     = ""
 }
+
+variable "parameter_apply_methods" {
+  type        = map(string)
+  default     = {}
+  description = "Apply methods by parameter name for the managed parameter group"
+}

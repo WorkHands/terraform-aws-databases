@@ -33,10 +33,11 @@ module "parameter_group" {
   count  = var.create_parameter_group ? 1 : 0
   source = "../parameter-group"
 
-  engine_version = var.engine_version
-  force_ssl      = var.force_ssl
-  name           = local.parameter_group_name
-  tags           = var.tags
+  engine_version          = var.engine_version
+  force_ssl               = var.force_ssl
+  name                    = local.parameter_group_name
+  parameter_apply_methods = var.parameter_apply_methods
+  tags                    = var.tags
 }
 
 locals {
