@@ -20,6 +20,12 @@ variable "parameters" {
   description = "Parameters to the applied to the database"
 }
 
+variable "parameter_apply_methods" {
+  type        = map(string)
+  default     = {}
+  description = "Apply methods by parameter name. Defaults to pending-reboot."
+}
+
 variable "tags" {
   type        = map(string)
   default     = {}

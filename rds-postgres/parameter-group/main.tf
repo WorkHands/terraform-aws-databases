@@ -23,7 +23,7 @@ resource "aws_db_parameter_group" "this" {
     for_each = local.parameters
 
     content {
-      apply_method = "pending-reboot"
+      apply_method = lookup(var.parameter_apply_methods, parameter.key, "pending-reboot")
       name         = parameter.key
       value        = parameter.value
     }

@@ -198,6 +198,12 @@ variable "parameter_group_name" {
   default     = ""
 }
 
+variable "parameter_apply_methods" {
+  type        = map(string)
+  default     = {}
+  description = "Apply methods by parameter name for the managed parameter group"
+}
+
 # Security group variables
 
 variable "allowed_cidr_blocks" {
@@ -273,4 +279,3 @@ variable "subnet_ids" {
   type        = list(string)
   default     = null
 }
-
